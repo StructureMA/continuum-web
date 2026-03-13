@@ -1,65 +1,118 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      {/* ── Above the fold — the question, nothing else ── */}
+      <section className="min-h-svh flex items-center justify-center px-6">
+        <h1 className="text-[clamp(1.75rem,5vw,3.25rem)] font-light tracking-tight text-center leading-tight">
+          <span className="text-foreground/90">How will you be remembered</span>
+          <span className="text-violet">?</span>
+        </h1>
+      </section>
+
+      {/* ── Below the fold — earns its place ── */}
+      <section className="mx-auto max-w-2xl px-6 pb-32">
+        <p className="text-[clamp(1rem,2.5vw,1.25rem)] text-foreground/80 font-light leading-relaxed mb-24">
+          Continuum is a living record of who you are — built slowly, honestly,
+          on your own terms.
+        </p>
+
+        <div className="space-y-20">
+          <div>
+            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+              What it is
+            </h2>
+            <p className="text-[15px] text-foreground/70 leading-relaxed">
+              A place to build something that outlasts you. Not a memorial — a
+              portrait. Made from the things you actually said, the photos you
+              actually took, the answers you gave when the questions caught you
+              off guard. Something the people you love can hold.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+              Who builds it
+            </h2>
+            <p className="text-[15px] text-foreground/70 leading-relaxed">
+              You do. One question at a time, arriving when you least expect it.
+              Your phone&apos;s own AI reads your photos, messages, and notes — on
+              your device, never leaving it — to understand who you are at your
+              best. Then it helps you say what you actually mean.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+              Why it matters
+            </h2>
+            <p className="text-[15px] text-foreground/70 leading-relaxed">
+              Because the people who love you will one day try to piece together
+              who you were. And they&apos;ll wish they had more than photos and
+              guesses. Continuum gives them something real — something you chose
+              to leave behind, on purpose, in your own words.
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* App Store placeholder */}
+        <div className="mt-24 pt-12 border-t border-white/5">
+          <p className="text-muted text-[13px] mb-4">Coming to iOS</p>
+          <div className="inline-flex items-center gap-3 px-5 py-3 rounded-xl bg-surface border border-white/5 text-foreground/60 text-[14px]">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" className="opacity-50">
+              <path d="M15.52 14.29c-.36.82-.53 1.19-.99 1.91-.64.99-1.55 2.23-2.67 2.24-1 .01-1.26-.65-2.62-.64-1.36.01-1.65.66-2.65.65-1.12-.01-1.98-1.12-2.62-2.11C2.48 13.84 2.33 10.98 3.48 9.47c.82-1.08 2.1-1.71 3.28-1.71 1.22 0 1.98.65 2.99.65.98 0 1.57-.66 2.98-.66 1.04 0 2.18.56 2.99 1.54-2.63 1.44-2.2 5.2.4 6.34-.5 1.16-.74 1.66-1.6 2.66zM12.14 5.88c.5-.64.88-1.54.74-2.46-.82.05-1.77.58-2.33 1.26-.5.61-.92 1.52-.76 2.4.89.03 1.82-.5 2.35-1.2z"/>
+            </svg>
+            App Store — Coming Soon
+          </div>
         </div>
-      </main>
-    </div>
+
+        {/* Navigation to other pages */}
+        <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <PageLink
+            href="/what"
+            title="What is Continuum"
+            desc="The long, honest answer"
+          />
+          <PageLink
+            href="/how"
+            title="How it works"
+            desc="Plain language, step by step"
+          />
+          <PageLink
+            href="/privacy"
+            title="Privacy"
+            desc="The most important page on this site"
+          />
+          <PageLink
+            href="/about"
+            title="The person behind it"
+            desc="Why this exists"
+          />
+        </div>
+      </section>
+    </>
+  );
+}
+
+function PageLink({
+  href,
+  title,
+  desc,
+}: {
+  href: string;
+  title: string;
+  desc: string;
+}) {
+  return (
+    <Link
+      href={href}
+      className="group block p-5 rounded-xl bg-surface/50 border border-white/5 hover:border-violet/20 transition-colors"
+    >
+      <p className="text-[14px] text-foreground/90 mb-1 group-hover:text-violet transition-colors">
+        {title}
+      </p>
+      <p className="text-[12px] text-muted">{desc}</p>
+    </Link>
   );
 }
