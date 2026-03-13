@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy",
   description:
-    "The most important page on this site. What Continuum looks at, what it leaves alone, and where your data lives.",
+    "The most important page on this site. What continuum looks at, what it leaves alone, and where your data lives.",
 };
 
 export default function PrivacyPage() {
@@ -17,10 +17,10 @@ export default function PrivacyPage() {
       </p>
 
       <div className="space-y-20">
-        {/* What Continuum looks at */}
+        {/* What continuum looks at */}
         <section>
           <h2 className="text-[13px] text-violet uppercase tracking-widest mb-6">
-            What Continuum looks at
+            What continuum looks at
           </h2>
           <div className="space-y-4 text-[15px] text-foreground/70 leading-relaxed">
             <p>
@@ -33,10 +33,10 @@ export default function PrivacyPage() {
           </div>
         </section>
 
-        {/* What Continuum leaves alone */}
+        {/* What continuum leaves alone */}
         <section>
           <h2 className="text-[13px] text-violet uppercase tracking-widest mb-6">
-            What Continuum leaves alone
+            What continuum leaves alone
           </h2>
           <div className="space-y-4 text-[15px] text-foreground/70 leading-relaxed">
             <p>
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
               On your device. Always.
             </p>
             <p>
-              Continuum uses Apple Foundation Models — Apple&apos;s on-device AI — to
+              continuum uses Apple Foundation Models — Apple&apos;s on-device AI — to
               read and understand your data using your phone&apos;s own Neural
               Engine. Nothing is transmitted to our servers. We don&apos;t have
               access to your photos or messages. We never will.
@@ -76,14 +76,14 @@ export default function PrivacyPage() {
           </div>
         </section>
 
-        {/* What Continuum is not */}
+        {/* What continuum is not */}
         <section>
           <h2 className="text-[13px] text-violet uppercase tracking-widest mb-6">
-            What Continuum is not
+            What continuum is not
           </h2>
           <div className="space-y-4 text-[15px] text-foreground/70 leading-relaxed">
             <p>
-              Continuum is not an impersonation engine. It is not a ghost. It is
+              continuum is not an impersonation engine. It is not a ghost. It is
               not designed to simulate you after you are gone in a way that
               could be mistaken for the real you.
             </p>
@@ -103,7 +103,7 @@ export default function PrivacyPage() {
             AI transparency
           </h2>
           <div className="space-y-4 text-[15px] text-foreground/70 leading-relaxed">
-            <p>Continuum uses AI in two ways:</p>
+            <p>continuum uses AI in two ways:</p>
             <div className="space-y-4 pl-5 border-l border-white/10">
               <p>
                 <span className="text-foreground/90">Apple Foundation Models</span>{" "}
@@ -118,7 +118,7 @@ export default function PrivacyPage() {
               </p>
             </div>
             <p>
-              Continuum does not use AI to simulate, replace, or impersonate
+              continuum does not use AI to simulate, replace, or impersonate
               you. It uses AI to help you say what you actually mean, and to
               make sure the people you love can hear it the way you meant it.
             </p>
@@ -128,7 +128,7 @@ export default function PrivacyPage() {
         {/* The line */}
         <div className="pt-12 border-t border-white/5">
           <p className="text-[clamp(1rem,2.5vw,1.25rem)] text-foreground/60 font-light leading-relaxed italic">
-            Continuum does not own your story. It holds it.
+            continuum does not own your story. It holds it.
           </p>
         </div>
       </div>

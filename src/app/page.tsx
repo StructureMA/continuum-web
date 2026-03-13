@@ -1,26 +1,28 @@
 import Link from "next/link";
+import { SpinningLogo } from "@/components/SpinningLogo";
 
 export default function Home() {
   return (
     <>
       {/* ── Above the fold — the question, nothing else ── */}
-      <section className="min-h-svh flex items-center justify-center px-6">
-        <h1 className="text-[clamp(1.75rem,5vw,3.25rem)] font-light tracking-tight text-center leading-tight">
-          <span className="text-foreground/90">How will you be remembered</span>
+      <section className="min-h-svh flex flex-col items-center justify-center px-6">
+        <h1 className="text-[clamp(1.75rem,5vw,3.25rem)] tracking-tight text-center leading-tight">
+          <span className="text-foreground/90">What will your memory say about you</span>
           <span className="text-violet">?</span>
         </h1>
+        <SpinningLogo />
       </section>
 
       {/* ── Below the fold — earns its place ── */}
       <section className="mx-auto max-w-2xl px-6 pb-32">
         <p className="text-[clamp(1rem,2.5vw,1.25rem)] text-foreground/80 font-light leading-relaxed mb-24">
-          Continuum is a living record of who you are — built slowly, honestly,
+          continuum is a living record of who you are — built slowly, honestly,
           on your own terms.
         </p>
 
         <div className="space-y-20">
           <div>
-            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+            <h2 className="text-[14px] text-violet uppercase tracking-widest mb-5">
               What it is
             </h2>
             <p className="text-[15px] text-foreground/70 leading-relaxed">
@@ -32,7 +34,7 @@ export default function Home() {
           </div>
 
           <div>
-            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+            <h2 className="text-[14px] text-violet uppercase tracking-widest mb-5">
               Who builds it
             </h2>
             <p className="text-[15px] text-foreground/70 leading-relaxed">
@@ -44,13 +46,13 @@ export default function Home() {
           </div>
 
           <div>
-            <h2 className="text-[13px] text-violet uppercase tracking-widest mb-5">
+            <h2 className="text-[14px] text-violet uppercase tracking-widest mb-5">
               Why it matters
             </h2>
             <p className="text-[15px] text-foreground/70 leading-relaxed">
               Because the people who love you will one day try to piece together
               who you were. And they&apos;ll wish they had more than photos and
-              guesses. Continuum gives them something real — something you chose
+              guesses. continuum gives them something real — something you chose
               to leave behind, on purpose, in your own words.
             </p>
           </div>
@@ -71,7 +73,7 @@ export default function Home() {
         <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 gap-4">
           <PageLink
             href="/what"
-            title="What is Continuum"
+            title="What is continuum"
             desc="The long, honest answer"
           />
           <PageLink
@@ -109,7 +111,7 @@ function PageLink({
       href={href}
       className="group block p-5 rounded-xl bg-surface/50 border border-white/5 hover:border-violet/20 transition-colors"
     >
-      <p className="text-[14px] text-foreground/90 mb-1 group-hover:text-violet transition-colors">
+      <p className="text-[14px] font-display text-foreground/90 mb-1 group-hover:text-violet transition-colors">
         {title}
       </p>
       <p className="text-[12px] text-muted">{desc}</p>

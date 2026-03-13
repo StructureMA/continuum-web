@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "What is Continuum",
+  title: "What is continuum",
   description:
     "A living record, not a memorial. Not a grief product. Not a ghost. A gift.",
 };
@@ -10,12 +10,12 @@ export default function WhatPage() {
   return (
     <article className="mx-auto max-w-2xl px-6 pt-32 pb-32">
       <h1 className="text-[clamp(1.5rem,4vw,2.5rem)] font-light tracking-tight mb-16 leading-tight">
-        What is Continuum
+        What is continuum
       </h1>
 
       <div className="space-y-8 text-[15px] text-foreground/70 leading-relaxed">
         <p>
-          Continuum is a living record of who you are. Not who you present
+          continuum is a living record of who you are. Not who you present
           yourself as on social media. Not the version your resume tells. The
           real one — the one that shows up in the way you talk to your kids, the
           photos you take when no one asks you to, the things you believe
@@ -25,7 +25,7 @@ export default function WhatPage() {
         <p>
           It is not a memorial. It is not built for people who are leaving — it
           is built for people who are living. The difference matters. A memorial
-          is something other people make about you after you&apos;re gone. Continuum
+          is something other people make about you after you&apos;re gone. continuum
           is something you make yourself, while you&apos;re here, with full control
           over every word.
         </p>
@@ -35,7 +35,7 @@ export default function WhatPage() {
             What it is not
           </h2>
           <p>
-            Continuum is not a grief product. It is not a ghost. It will never
+            continuum is not a grief product. It is not a ghost. It will never
             try to simulate you, impersonate you, or create a version of you
             that could be mistaken for the real thing. What it builds is a record
             — honest, intentional, governed entirely by rules you set while you
@@ -63,7 +63,7 @@ export default function WhatPage() {
         </p>
 
         <p>
-          Continuum was built because someone looked at that problem and decided
+          continuum was built because someone looked at that problem and decided
           to build something honest about it. Not a startup with a growth
           strategy. Not an AI company looking for a use case. A tool for people
           who care about being remembered accurately.

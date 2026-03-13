@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between gap-12">
           <div className="max-w-xs">
             <p className="text-foreground font-medium text-[15px] mb-3">
-              Continuum
+              continuum
             </p>
             <p className="text-muted text-[13px] leading-relaxed">
               A living record of who you are — built slowly, honestly, on your
@@ -22,7 +22,7 @@ export function Footer() {
               </p>
               <div className="flex flex-col gap-3">
                 <Link href="/what" className="text-[13px] text-muted hover:text-foreground transition-colors">
-                  What is Continuum
+                  What is continuum
                 </Link>
                 <Link href="/how" className="text-[13px] text-muted hover:text-foreground transition-colors">
                   How it works
@@ -38,8 +38,14 @@ export function Footer() {
                 <Link href="/privacy" className="text-[13px] text-muted hover:text-foreground transition-colors">
                   Privacy
                 </Link>
+                <Link href="/privacy-policy" className="text-[13px] text-muted hover:text-foreground transition-colors">
+                  Privacy Policy
+                </Link>
+                <Link href="/terms" className="text-[13px] text-muted hover:text-foreground transition-colors">
+                  Terms of Service
+                </Link>
                 <Link href="/about" className="text-[13px] text-muted hover:text-foreground transition-colors">
-                  The person behind it
+                  About
                 </Link>
               </div>
             </div>
@@ -48,10 +54,10 @@ export function Footer() {
 
         <div className="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
           <p className="text-muted text-[12px]">
-            &copy; {new Date().getFullYear()} Continuum. All rights reserved.
+            &copy; {new Date().getFullYear()} continuum. All rights reserved.
           </p>
           <p className="text-muted/50 text-[12px] italic">
-            Continuum does not own your story. It holds it.
+            continuum does not own your story. It holds it.
           </p>
         </div>
       </div>

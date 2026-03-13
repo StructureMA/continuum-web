@@ -1,11 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const links = [
-  { href: "/what", label: "What is Continuum" },
+  { href: "/what", label: "What is continuum" },
   { href: "/how", label: "How it works" },
   { href: "/privacy", label: "Privacy" },
   { href: "/about", label: "About" },
@@ -20,9 +21,16 @@ export function Nav() {
       <div className="mx-auto max-w-5xl flex items-center justify-between px-6 h-14">
         <Link
           href="/"
-          className="text-foreground font-medium tracking-tight text-[15px]"
+          className="flex items-center gap-2 text-foreground font-display tracking-wide text-[16px]"
         >
-          Continuum
+          <Image
+            src="/logo.png"
+            alt="continuum"
+            width={28}
+            height={14}
+            className="opacity-90"
+          />
+          continuum
         </Link>
 
         {/* Desktop */}
@@ -31,7 +39,7 @@ export function Nav() {
             <Link
               key={href}
               href={href}
-              className={`text-[13px] transition-colors ${
+              className={`text-[13px] font-display transition-colors ${
                 pathname === href
                   ? "text-foreground"
                   : "text-muted hover:text-foreground"
@@ -75,7 +83,7 @@ export function Nav() {
               key={href}
               href={href}
               onClick={() => setOpen(false)}
-              className={`block px-6 py-3 text-[14px] border-b border-white/5 transition-colors ${
+              className={`block px-6 py-3 text-[14px] font-display border-b border-white/5 transition-colors ${
                 pathname === href
                   ? "text-foreground"
                   : "text-muted hover:text-foreground"

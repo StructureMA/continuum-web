@@ -22,6 +22,7 @@
   --color-violet-tint: var(--violet-tint);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-baumans);
 }
 
 html {
@@ -36,7 +37,123 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@layer base {
+  h1, h2, h3, .font-display {
+    font-family: var(--font-baumans), system-ui, sans-serif !important;
+  }
+}
+
 ::selection {
   background: rgba(159, 143, 239, 0.3);
   color: var(--foreground);
 }
+
+/* ── Birth sequence animations ── */
+
+@keyframes resolve {
+  0% {
+    opacity: 0;
+    filter: blur(12px);
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: scale(1);
+  }
+}
+
+@keyframes resolve-subtle {
+  0% {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+  }
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(2%, -1%) scale(1.02);
+  }
+  66% {
+    transform: translate(-1%, 1%) scale(0.99);
+  }
+}
+
+@keyframes breathe {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes grain-shift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-2%, -1%); }
+}
+
+@keyframes iridescent {
+  0% { color: #88d4e0; }
+  33% { color: #9F8FEF; }
+  66% { color: #7ec4b8; }
+  100% { color: #88d4e0; }
+}
+
+@keyframes scroll-hint {
+  0%, 100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.6;
+    transform: translateY(6px);
+  }
+}
+
+.animate-resolve {
+  animation: resolve 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.animate-resolve-subtle {
+  animation: resolve-subtle 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.animate-drift {
+  animation: drift 20s ease-in-out infinite;
+}
+
+.animate-breathe {
+  animation: breathe 6s ease-in-out infinite;
+}
+
+.animate-grain {
+  animation: grain-shift 8s ease-in-out infinite;
+}
+
+.animate-iridescent {
+  animation: iridescent 8s ease-in-out infinite;
+}
+
+.animate-scroll-hint {
+  animation: scroll-hint 2.5s ease-in-out infinite;
+}
+
+/* Delay utilities */
+.delay-300 { animation-delay: 300ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-700 { animation-delay: 700ms; }
+.delay-1000 { animation-delay: 1000ms; }
+.delay-1500 { animation-delay: 1500ms; }
+.delay-2000 { animation-delay: 2000ms; }
+.delay-2500 { animation-delay: 2500ms; }
+.delay-3000 { animation-delay: 3000ms; }
